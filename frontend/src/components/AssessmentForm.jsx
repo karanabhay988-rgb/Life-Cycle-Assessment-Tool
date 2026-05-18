@@ -36,7 +36,7 @@ export default function AssessmentForm({ onSaved }) {
 
   return (
     <form onSubmit={submit}>
-      <input name="material" placeholder="Material" onChange={handleChange} value={form.material} required />
+      <input name="material" placeholder="Materials" onChange={handleChange} value={form.material} required />
       <input name="source" placeholder="Source" onChange={handleChange} value={form.source} />
       <input name="energyUsed" placeholder="Energy (kWh)" onChange={handleChange} value={form.energyUsed} />
       <input name="waterUsed" placeholder="Water (L)" onChange={handleChange} value={form.waterUsed} />
